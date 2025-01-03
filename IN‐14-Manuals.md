@@ -7,7 +7,7 @@ Most important key facts for operation:
 * Operating current (comma): **0,3 - 0,7 mA**
 
 # Translated
-Images below translated into englisch.
+[Originals](#originals) below translated into englisch.
 ![IN-14_01](https://github.com/user-attachments/assets/b451b743-574a-4a43-91b0-4ff0d387f7a1)
 ![IN-14_02](https://github.com/user-attachments/assets/91c3aaf0-1d0a-45b2-a121-e76c75e473d3)
 ![IN14_03](https://github.com/user-attachments/assets/c887ff8a-e736-4c35-8c70-130d3a8ff813)
