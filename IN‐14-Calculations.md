@@ -1,0 +1,36 @@
+# Baseline
+Based on the [manuals](IN‐14-Manuals) there is a range of possible operation points.  
+To safe some lifetime I choose a operation point near the lower end of the possible range.
+
+The higher the power on the tube, the shorter its lifespan and the geater the cathode poisoning effect.
+
+## Operation point
+* Supply = strike voltage ($U_s$): **170V**
+* Maintain voltage ($U_m$): **140V**
+* Current digits ($I_d$): **2,5mA**
+* Current comma ($I_c$): **0,4mA**
+This is also pretty much identical to other nixie driver dimensioning found on the internet.
+
+# Resistor dimensioning
+## Anode resistor
+### Common resistor
+First the common anode resistor for digits and comma.  
+Designed for digits, since it's the smaller one:
+
+$R_{A} = \frac{U_s - U_m}{I_d} = \frac{170V - 140V}{2,5mA} = 12k\Omega$
+
+### Comma resistor
+The commas need an additional resistor on row on their cathode, since the common anode one only is to small.
+
+$R_{C} = \frac{U_s - U_m}{I_c} - R_{ad} = \frac{170V - 140V}{0,4mA} - 12k\Omega = 75k\Omega - 12k\Omega = 63k\Omega$
+
+## Base resistor
+On the base connection of the `MPSA42` transistor will be $U_O = 3,3V$ of the RPI Pico GPIO.  
+The current gain is current-dependent and will be at defined operation point approximately $h = 25$.  
+Base-Emitter voltage $U_{BE}$ will be neglected here.
+
+### Digits
+$R_{Bd} = \frac{U_O}{\frac{I_d}{h}} = \frac{3,3V}{\frac{2,5mA}{25}} = 33k\Omega$
+
+### Comma
+$R_{Bc} = \frac{U_O}{\frac{I_c}{h}} = \frac{3,3V}{\frac{0,4mA}{25}} = 206,25k\Omega$
