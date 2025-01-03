@@ -2,7 +2,7 @@
 Based on the [manuals](IN‐14-Manuals) there is a range of possible operation points.  
 To safe some lifetime I choose a operation point near the lower end of the possible range.
 
-The higher the power on the tube, the shorter its lifespan and the geater the cathode poisoning effect.
+The higher the power on the tube, the shorter its lifespan and the geater the cathode poisoning effect (*but the shinyer it glows...*).
 
 ## Operation point
 * Supply = strike voltage ($U_s$): **170V**
@@ -13,6 +13,8 @@ This is also pretty much identical to other nixie driver dimensioning found on t
 
 # Resistor dimensioning
 ## Anode resistor
+Collector-Emitter voltage of the `MPSA42` will be neglected.
+
 ### Common resistor
 First the common anode resistor for digits and comma.  
 Designed for digits, since it's the smaller one:
