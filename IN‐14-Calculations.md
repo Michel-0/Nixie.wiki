@@ -8,7 +8,8 @@ The higher the power on the tube, the shorter its lifespan and the geater the ca
 * Supply = strike voltage ($U_s$): **170V**
 * Maintain voltage ($U_m$): **140V**
 * Current digits ($I_d$): **2,5mA**
-* Current comma ($I_c$): **0,4mA**  
+* Current comma ($I_c$): **0,4mA**
+
 This is also pretty much identical to other nixie driver dimensioning found on the internet.
 
 *Info note*:  
