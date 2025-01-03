@@ -12,6 +12,10 @@ The higher the power on the tube, the shorter its lifespan and the geater the ca
 This is also pretty much identical to other nixie driver dimensioning found on the internet.
 
 # Resistor dimensioning
+## Concept
+Basic layout for understanding.
+![Driver](https://github.com/user-attachments/assets/a6680a92-fffa-439e-ab16-8373fa1b85fc)
+
 ## Anode resistor
 Collector-Emitter voltage of the `MPSA42` will be neglected.
 
