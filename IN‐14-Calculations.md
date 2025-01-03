@@ -11,6 +11,11 @@ The higher the power on the tube, the shorter its lifespan and the geater the ca
 * Current comma ($I_c$): **0,4mA**
 This is also pretty much identical to other nixie driver dimensioning found on the internet.
 
+*Info note*:  
+Each digit has a different cathode surface size, so actually each digit *should* have its individual and distinct resitstor value.  
+For simplicity we'll ignore that and accept, that the power load and current on each digit will slightly differ.  
+Because of the operational range window in the manual this shouldn't be a problem.
+
 # Resistor dimensioning
 ## Concept
 Basic layout for understanding.
