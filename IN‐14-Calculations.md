@@ -1,6 +1,6 @@
 # Baseline
 Based on the [manuals](IN‐14-Manuals) there is a range of possible operation points.  
-To safe some lifetime I choose a operation point near the lower end of the possible range.
+To safe some lifetime, choose a operation point near the lower end of the possible range.
 
 The higher the power on the tube, the shorter its lifespan and the geater the cathode poisoning effect (*but the shinyer it glows...*).
 
@@ -46,3 +46,15 @@ $R_{Bd} = \frac{U_O}{\frac{I_d}{h}} = \frac{3,3V}{\frac{2,5mA}{25}} = 33k\Omega$
 
 ### Comma
 $R_{Bc} = \frac{U_O}{\frac{I_c}{h}} = \frac{3,3V}{\frac{0,4mA}{25}} = 206,25k\Omega$
+
+## Transition to PCB
+One last simplification among all others already mentioned:  
+To make it easier (*and cheaper*) to order all necessary parts there should be as much identical resistors as possible.
+* $12k\Omega$: common anode resistor.  
+**1** per tube.
+* $33k\Omega$: digits base resistor and 2 of them as cathode comma resistors.  
+**12** per tube.
+* $100k\Omega$: 2 of them as comma base resistors.  
+**2** per tube.
+
+These will also be usable for the IN-3 colon dot tubes.
