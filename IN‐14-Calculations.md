@@ -35,11 +35,11 @@ $R_{C} = \frac{U_S - U_N}{I_c} - R_{A} = \frac{170V - 140V}{0,4mA} - 12k\Omega =
 
 ## Base resistor
 On the base connection of the `MPSA42` transistor will be $U_{PI} = 3,3V$ of the RPI Pico GPIO.  
-The current gain is current-dependent and will be at defined operation point approximately $h = 27$.  
+The current gain is current-dependent after some testing might be at defined operation point approximately $h = 35$.  
 Base-Emitter voltage $U_{BE}$ is about 0,7V.
 
 ### Digits
-$R_{Bd} = \frac{U_{PI}-U_{BE}}{\frac{I_d}{h}} = \frac{3,3V-0,7V}{\frac{2,5mA}{27}} = 28,08k\Omega$
+$R_{Bd} = \frac{U_{PI}-U_{BE}}{\frac{I_d}{h}} = \frac{3,3V-0,7V}{\frac{2,5mA}{35}} = 36,4k\Omega$
 
 ### Comma
-$R_{Bc} = \frac{U_{PI}-U_{BE}}{\frac{I_c}{h}} = \frac{3,3V-0,7V}{\frac{0,4mA}{27}} = 175,5k\Omega$
+$R_{Bc} = \frac{U_{PI}-U_{BE}}{\frac{I_c}{h}} = \frac{3,3V-0,7V}{\frac{0,4mA}{35}} = 227,5k\Omega$
