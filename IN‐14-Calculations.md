@@ -5,8 +5,8 @@ To safe some lifetime, choose a operation point near the lower end of the possib
 The higher the power on the tube, the shorter its lifespan and the geater the cathode poisoning effect (*but the shinyer it glows...*).
 
 ## Operation point
-* Supply = strike voltage ($U_s$): **170V**
-* Maintain voltage ($U_m$): **140V**
+* Supply = strike voltage ($U_S$): **170V**
+* Maintain voltage ($U_N$): **140V**
 * Current digits ($I_d$): **2,5mA**
 * Current comma ($I_c$): **0,4mA**
 
@@ -23,38 +23,23 @@ Basic layout for understanding.
 ![Driver](https://github.com/user-attachments/assets/a6680a92-fffa-439e-ab16-8373fa1b85fc)
 
 ## Anode resistor
-Collector-Emitter voltage of the `MPSA42` will be neglected.
+Collector-Emitter voltage $U_{CE}$ of the `MPSA42` will be neglected.
 
-### Common resistor
-First the common anode resistor for digits and comma.  
-Designed for digits, since it's the smaller one:
-
-$R_{A} = \frac{U_s - U_m}{I_d} = \frac{170V - 140V}{2,5mA} = 12k\Omega$
+### Digits resistor
+This one is the common one at the anode.  
+$R_{A} = \frac{U_S - U_N}{I_d} = \frac{170V - 140V}{2,5mA} = 12k\Omega$
 
 ### Comma resistor
-The commas need an additional resistor on row on their cathode, since the common anode one only is to small.
-
-$R_{C} = \frac{U_s - U_m}{I_c} - R_{ad} = \frac{170V - 140V}{0,4mA} - 12k\Omega = 75k\Omega - 12k\Omega = 63k\Omega$
+This is the additional one on the comma cathode.  
+$R_{C} = \frac{U_S - U_N}{I_c} - R_{A} = \frac{170V - 140V}{0,4mA} - 12k\Omega = 63k\Omega$
 
 ## Base resistor
-On the base connection of the `MPSA42` transistor will be $U_O = 3,3V$ of the RPI Pico GPIO.  
-The current gain is current-dependent and will be at defined operation point approximately $h = 25$.  
-Base-Emitter voltage $U_{BE}$ will be neglected here.
+On the base connection of the `MPSA42` transistor will be $U_{PI} = 3,3V$ of the RPI Pico GPIO.  
+The current gain is current-dependent and will be at defined operation point approximately $h = 27$.  
+Base-Emitter voltage $U_{BE}$ is about 0,7V.
 
 ### Digits
-$R_{Bd} = \frac{U_O}{\frac{I_d}{h}} = \frac{3,3V}{\frac{2,5mA}{25}} = 33k\Omega$
+$R_{Bd} = \frac{U_{PI}-U_{BE}}{\frac{I_d}{h}} = \frac{3,3V-0,7V}{\frac{2,5mA}{27}} = 28,08k\Omega$
 
 ### Comma
-$R_{Bc} = \frac{U_O}{\frac{I_c}{h}} = \frac{3,3V}{\frac{0,4mA}{25}} = 206,25k\Omega$
-
-## Transition to PCB
-One last simplification among all others already mentioned:  
-To make it easier (*and cheaper*) to order all necessary parts there should be as much identical resistors as possible.
-* $12k\Omega$: common anode resistor.  
-**1** per tube.
-* $33k\Omega$: digits base resistor and 2 of them as cathode comma resistors.  
-**12** per tube.
-* $100k\Omega$: 2 of them as comma base resistors.  
-**2** per tube.
-
-These will also be usable for the IN-3 colon dot tubes.
+$R_{Bc} = \frac{U_{PI}-U_{BE}}{\frac{I_c}{h}} = \frac{3,3V-0,7V}{\frac{0,4mA}{27}} = 175,5k\Omega$
