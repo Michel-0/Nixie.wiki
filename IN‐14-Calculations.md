@@ -19,8 +19,8 @@ Because of the operational range window in the manual this shouldn't be a proble
 
 # Resistor dimensioning
 ## Concept
-Basic layout for understanding.
-![Driver](https://github.com/user-attachments/assets/a6680a92-fffa-439e-ab16-8373fa1b85fc)
+Basic layout for understanding.  
+![Driver](https://github.com/user-attachments/assets/8636ed24-8c01-4422-83ad-12759913671a)
 
 ## Anode resistor
 Collector-Emitter voltage $U_{CE}$ of the `MPSA42` will be neglected.
